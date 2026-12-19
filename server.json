@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bgdnkor/extra-inbox-guard",
+  "title": "Extra Inbox Guard \u2014 Prompt-Injection Firewall & Sanitizer for AI Agents",
+  "description": "Prompt-injection firewall & sanitizer for AI agents (emails, URLs, READMEs) via x402.",
+  "version": "1.0.0",
+  "websiteUrl": "https://extra-inbox-guard.extra-toolforge-4fba.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://extra-inbox-guard.extra-toolforge-4fba.workers.dev/mcp"
+    }
+  ]
+}
